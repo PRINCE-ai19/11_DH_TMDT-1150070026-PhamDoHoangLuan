@@ -1,0 +1,38 @@
+{
+  "name": "DT052 ICS Incident Detection Layer",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "ics-attack",
+  "description": "Các kỹ thuật tấn công ICS được phát hiện tự động bởi hệ thống DT052",
+  "techniques": [
+    {
+      "techniqueID": "T0886",
+      "score": 85,
+      "color": "#ffca28",
+      "comment": "Phát hiện đăng nhập SSH từ xa bất thường (Độ tin cậy: 85%)",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0855",
+      "score": 90,
+      "color": "#f44336",
+      "comment": "Phát hiện lệnh ghi đè Modbus Coil FC05 trái phép (Độ tin cậy: 90%)",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0836",
+      "score": 95,
+      "color": "#d32f2f",
+      "comment": "Phát hiện sửa đổi Mask Write Register FC22 thay đổi thông số lò hơi (Độ tin cậy: 95%)",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": ["#ffebee", "#f44336", "#b71c1c"],
+    "minValue": 0,
+    "maxValue": 100
+  }
+}
