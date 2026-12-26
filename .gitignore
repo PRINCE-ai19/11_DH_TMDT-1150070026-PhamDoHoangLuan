@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+~$*.docx
+~$*.pptx
+~$*.xlsx
+1150070023_PhamNgocAnhKhoi_11-DH-TMDT_ATBMHTTT.docx
+160_De_tai_Bai_tap_lon_An_toan_Bao_mat_HTTT_2026_2027.xlsx
+Bài báo không đưa ra một công cụ hay thuật toán mới.docx
+kich_ban_thuyet_trinh.txt
+Mon_ATBM.docx
+PPT_Thuyet_Trinh.pptx
+TRƯỜNG ĐẠI HỌC TÀI NGUYÊN VÀ MÔI TRƯỜNG TP.docx
+1150070026_PhamDoHoangLuan_11-DH-TMDT_ATBMHTTT.docx
+1150070026_PhamDoHoangLuan_11-DH-TMDT_ATBMHTTT_Final.docx
+11_TMĐT_1150070026_PhamDoHoangLuan.pptx
+Bai_bao/dịch.docx

@@ -1,0 +1,112 @@
+{
+  "generated_at_utc": "2026-12-26T09:39:55.428936+00:00",
+  "tlp_marking": "TLP:AMBER",
+  "total_events_analyzed": 7511,
+  "total_attack_alerts": 3758,
+  "total_benign_events": 3753,
+  "distinct_techniques_detected": 5,
+  "tactic_breakdown": {
+    "impact": 2527,
+    "discovery": 61,
+    "impair-process-control": 972,
+    "inhibit-response-function": 198
+  },
+  "kill_chain_stages": [
+    {
+      "technique_id": "T0846",
+      "stix_v19_id": "T0846",
+      "technique_name": "Remote System Discovery",
+      "tactics": [
+        "discovery"
+      ],
+      "severity": "MEDIUM",
+      "alert_count": 61,
+      "first_seen": "2014-12-15T22:23:56+00:00",
+      "last_seen": "2014-12-18T04:58:40+00:00",
+      "max_confidence": 0.96,
+      "mean_confidence": 0.958,
+      "sample_sources_sanitized": [
+        "10.0.2.***",
+        "192.168.1.***"
+      ],
+      "sample_rationale": "Quét dò địa chỉ trạm RTU (addr=4) hoặc mã hàm định danh (FC=43)",
+      "kill_chain_stage_order": 2
+    },
+    {
+      "technique_id": "T0855",
+      "stix_v19_id": "T1692.001",
+      "technique_name": "Unauthorized Command Message",
+      "tactics": [
+        "impair-process-control"
+      ],
+      "severity": "HIGH",
+      "alert_count": 14,
+      "first_seen": "2014-12-15T22:49:03+00:00",
+      "last_seen": "2014-12-18T13:14:52+00:00",
+      "max_confidence": 0.95,
+      "mean_confidence": 0.9221,
+      "sample_sources_sanitized": [
+        "192.168.1.***"
+      ],
+      "sample_rationale": "Tiêm mã hàm chẩn đoán/điều khiển cưỡng bức RTU (FC=8, len=12)",
+      "kill_chain_stage_order": 7
+    },
+    {
+      "technique_id": "T0836",
+      "stix_v19_id": "T0836",
+      "technique_name": "Modify Parameter",
+      "tactics": [
+        "impair-process-control"
+      ],
+      "severity": "CRITICAL",
+      "alert_count": 958,
+      "first_seen": "2014-12-15T23:00:37+00:00",
+      "last_seen": "2014-12-19T02:55:19+00:00",
+      "max_confidence": 0.93,
+      "mean_confidence": 0.93,
+      "sample_sources_sanitized": [
+        "192.168.1.***"
+      ],
+      "sample_rationale": "Sửa đổi trái phép tham số điều khiển PID/Setpoint (ResetRate=0.264744)",
+      "kill_chain_stage_order": 7
+    },
+    {
+      "technique_id": "T0814",
+      "stix_v19_id": "T0814",
+      "technique_name": "Denial of Service",
+      "tactics": [
+        "inhibit-response-function"
+      ],
+      "severity": "CRITICAL",
+      "alert_count": 198,
+      "first_seen": "2014-12-16T00:46:43+00:00",
+      "last_seen": "2014-12-19T02:28:34+00:00",
+      "max_confidence": 0.97,
+      "mean_confidence": 0.967,
+      "sample_sources_sanitized": [
+        "192.168.1.***"
+      ],
+      "sample_rationale": "Tốc độ CRC bất thường (26472) vượt ngưỡng an toàn [12336, 17990]",
+      "kill_chain_stage_order": 8
+    },
+    {
+      "technique_id": "T0832",
+      "stix_v19_id": "T0832",
+      "technique_name": "Manipulation of View",
+      "tactics": [
+        "impact"
+      ],
+      "severity": "HIGH",
+      "alert_count": 2527,
+      "first_seen": "2014-12-15T22:23:42+00:00",
+      "last_seen": "2014-12-19T02:42:34+00:00",
+      "max_confidence": 0.96,
+      "mean_confidence": 0.9428,
+      "sample_sources_sanitized": [
+        "192.168.1.***"
+      ],
+      "sample_rationale": "Phản hồi áp suất (0.755837) vi phạm bước lượng tử hóa ADC cảm biến RTU",
+      "kill_chain_stage_order": 9
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "ICS-CTI Mapper Automated Incident Layer (DT052)",
+  "versions": {
+    "attack": "19",
+    "navigator": "5.1.0",
+    "layer": "4.5"
+  },
+  "domain": "ics-attack",
+  "description": "Lớp trực quan hóa kỹ thuật tấn công ICS được sinh tự động bởi hệ thống ICS-CTI Mapper (TLP:AMBER)",
+  "techniques": [
+    {
+      "techniqueID": "T0846",
+      "score": 96,
+      "color": "#ffca28",
+      "comment": "Alerts: 61 | Mean Confidence: 96% | First: 2014-12-15T22:23:56+00:00 | Quét dò địa chỉ trạm RTU (addr=4) hoặc mã hàm định danh (FC=43)",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0855",
+      "score": 92,
+      "color": "#fb8c00",
+      "comment": "Alerts: 14 | Mean Confidence: 92% | First: 2014-12-15T22:49:03+00:00 | Tiêm mã hàm chẩn đoán/điều khiển cưỡng bức RTU (FC=8, len=12)",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1692.001",
+      "score": 92,
+      "color": "#fb8c00",
+      "comment": "Alerts: 14 | Mean Confidence: 92% | First: 2014-12-15T22:49:03+00:00 | Tiêm mã hàm chẩn đoán/điều khiển cưỡng bức RTU (FC=8, len=12)",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0836",
+      "score": 93,
+      "color": "#e53935",
+      "comment": "Alerts: 958 | Mean Confidence: 93% | First: 2014-12-15T23:00:37+00:00 | Sửa đổi trái phép tham số điều khiển PID/Setpoint (ResetRate=0.264744)",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0814",
+      "score": 97,
+      "color": "#e53935",
+      "comment": "Alerts: 198 | Mean Confidence: 97% | First: 2014-12-16T00:46:43+00:00 | Tốc độ CRC bất thường (26472) vượt ngưỡng an toàn [12336, 17990]",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T0832",
+      "score": 94,
+      "color": "#fb8c00",
+      "comment": "Alerts: 2527 | Mean Confidence: 94% | First: 2014-12-15T22:23:42+00:00 | Phản hồi áp suất (0.755837) vi phạm bước lượng tử hóa ADC cảm biến RTU",
+      "enabled": true
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#fff8e1",
+      "#fb8c00",
+      "#b71c1c"
+    ],
+    "minValue": 0,
+    "maxValue": 100
+  }
+}

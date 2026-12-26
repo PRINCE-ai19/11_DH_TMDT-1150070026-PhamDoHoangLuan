@@ -1,0 +1,87 @@
+{
+  "project_code": "DT052",
+  "system_name": "ICS-CTI Mapper",
+  "prepared_at_utc": "2026-12-26T09:39:51.228379+00:00",
+  "seed": 42,
+  "split_ratio": {
+    "train": 0.8,
+    "test": 0.2
+  },
+  "sources": {
+    "stix_bundle": {
+      "path": "data/stix_data/ics-attack.json",
+      "source_url": "https://github.com/mitre-attack/attack-stix-data",
+      "version": "19.2",
+      "modified": "2026-08-05T21:34:28.409Z",
+      "license": "Apache-2.0 / MITRE ATT&CK Terms of Use",
+      "sha256": "659afaaa360a790bdc022a06ee7e11d703f881b89d21479022440d451a88ab3e"
+    },
+    "ics_telemetry_dataset": {
+      "path": "data/raw_logs/IanArffDataset.csv",
+      "source_url": "https://github.com/ahsan-z-khan/IDS-Model-for-SCADA",
+      "origin": "Morris & Gao, Mississippi State University Critical Infrastructure Protection Center",
+      "license": "Public Academic Research Dataset (MSU SCADA Lab)",
+      "sha256": "188b12f21a05e9b7fcf121a274cead5a491afea059c5ddbf64162f5aa14908b1"
+    }
+  },
+  "processed_artifacts": {
+    "train_jsonl": {
+      "path": "data/processed/train.jsonl",
+      "records": 30037,
+      "sha256": "c647d8c6bd5f14958c456a4b64f895dd29809f7f5d49501b536b84f50ab194e2"
+    },
+    "test_jsonl": {
+      "path": "data/processed/test.jsonl",
+      "records": 7511,
+      "sha256": "1de8a4c450e3f93a875c3d13e55a7e64decc8fdce4f94f6ba837271b318dc28e"
+    }
+  },
+  "quality_checks": {
+    "malformed_rows": 0,
+    "duplicate_rows_removed": 236691,
+    "ambiguous_collisions_removed": 389,
+    "train_test_signature_overlap": 0,
+    "zero_label_leakage_verified": true
+  },
+  "schema_fields": [
+    "event_id",
+    "signature_hash",
+    "timestamp",
+    "epoch_time",
+    "src_ip",
+    "dst_ip",
+    "protocol",
+    "address",
+    "function_code",
+    "length",
+    "setpoint",
+    "setpoint_raw",
+    "gain",
+    "gain_raw",
+    "reset_rate",
+    "reset_rate_raw",
+    "deadband",
+    "deadband_raw",
+    "cycle_time",
+    "cycle_time_raw",
+    "rate",
+    "rate_raw",
+    "system_mode",
+    "system_mode_raw",
+    "control_scheme",
+    "control_scheme_raw",
+    "pump",
+    "pump_raw",
+    "solenoid",
+    "solenoid_raw",
+    "pressure_measurement",
+    "pressure_raw",
+    "crc_rate",
+    "command_response",
+    "label_binary",
+    "msu_category",
+    "msu_category_name",
+    "msu_specific_class",
+    "ground_truth_technique"
+  ]
+}
